@@ -3,6 +3,7 @@ import { Context } from './context'
 import { createCallable, joinPrototype, symbols, Tracker } from './utils'
 
 export abstract class Service<out T = never> {
+  // unique symbol 保证内存唯一
   static readonly init: unique symbol = symbols.init
   static readonly check: unique symbol = symbols.check
   static readonly config: unique symbol = symbols.config
